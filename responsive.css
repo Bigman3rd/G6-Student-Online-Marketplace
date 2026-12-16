@@ -1,0 +1,20 @@
+/* G6 Marketplace - tablet and mobile layouts */
+@media (max-width:1024px){
+ .grid5{grid-template-columns:repeat(3,1fr)}.grid4{grid-template-columns:repeat(2,1fr)}
+ .fgrid{grid-template-columns:1fr 1fr}.bar{gap:16px;flex-wrap:wrap}.search{order:3;flex-basis:100%;max-width:none}
+ .perks{grid-template-columns:1fr 1fr}.perks div:nth-child(2){border-right:0}.perks div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+ .detail{gap:28px}.mainnav{gap:20px;overflow-x:auto;white-space:nowrap}
+}
+@media (max-width:768px){
+ .topbar span:nth-child(n+2){display:none}
+ .herogrid,.detail,.cgrid,.shop,.dash,.tgrid{grid-template-columns:1fr}
+ .hero img{max-width:340px;margin:auto}.promo{padding:22px}.promo span{display:none}
+ .crow{grid-template-columns:80px 1fr;}.crow .qty,.crow .rm{grid-column:2}
+ .side{flex-direction:row;flex-wrap:wrap}.dash .side{position:static}.side h3{width:100%}
+ .copy{flex-direction:column;gap:6px}.steps{gap:10px;font-size:13px}.steps li+li::before{width:20px;margin-right:10px}
+}
+@media (max-width:520px){
+ .grid5,.grid4{grid-template-columns:1fr 1fr;gap:12px}.fgrid,.two{grid-template-columns:1fr}
+ .icons span{display:none}.perks{grid-template-columns:1fr}.perks div{border-right:0!important;border-bottom:1px solid var(--line)}
+ .actions{flex-direction:column}.news form{flex-direction:column;gap:8px}.news input,.news .btn{border-radius:6px}
+}
